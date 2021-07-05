@@ -19,7 +19,7 @@
 ```
 #!/bin/bash
 echo "Quake: " | tee ~/.emulationstation/last_launch.log
-FOLDER=`cat $1`
+FOLDER=`cat "$1"`
 /opt/retroarch/bin/retroarch32 --config /home/odroid/.config/retroarch32/retroarch.cfg -L /home/odroid/.config/retroarch32/cores/tyrquake_libretro.so /roms/quake/$FOLDER/pak0.pak 2>&1 | tee -a ~/.emulationstation/last_launch.log
 ```
 
