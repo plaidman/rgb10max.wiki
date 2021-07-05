@@ -1,3 +1,5 @@
+## how to use
+
 1) add an entry into `/etc/emulationstation/es_systems.cfg`:
 
 ```
@@ -27,4 +29,26 @@ FOLDER=`cat $1`
 
 ---
 
-Users can add `pak1.pak` to the existing `/roms/quake/id1` folder to upgrade to the full version. They can also add other folders with mission packs or mods into `/roms/quake`, then add a `.q1` file named whatever they want, that contains the name of the mission or mod folder.
+## how to upgrade to full version
+
+1) add `pak1.pak` and any `music` folder to `/roms/quake/id1`
+2) rename `Quake (shareware).q1` to `Quake (full game).q1`
+    - this step is not _required_ but it makes the game list look better
+
+---
+
+## how to add mission packs and mods
+
+1) add your mission pack or mod folder into `/roms/quake` that contains your pak files and music files
+    - e.g. `/roms/quake/rogue`
+2) create a `.quake` text file that contains the name of the folder
+    - e.g. `/roms/quake/Dissolution of Eternity.quake` that contains `rogue`
+3) restart emulationstation
+
+---
+
+## notes
+
+- theme packs will probably have to be updated to include this new game
+- my goal was to make quake mods and mission packs loadable in ES -- a la doom
+- secondary goal is to make it easier to load them than creating a whole .sh file to load the binary and point it to the correct folder
