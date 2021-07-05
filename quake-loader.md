@@ -41,8 +41,8 @@ FOLDER=`cat $1`
 
 1) add your mission pack or mod folder into `/roms/quake` that contains your pak files and music files
     - e.g. `/roms/quake/rogue`
-2) create a `.quake` text file that contains the name of the folder
-    - e.g. `/roms/quake/Dissolution of Eternity.quake` that contains `rogue`
+2) create a `<modname>.q1` text file that contains the name of the folder
+    - e.g. `/roms/quake/Dissolution of Eternity.quake` file with the text `rogue`
 3) restart emulationstation
 
 ---
