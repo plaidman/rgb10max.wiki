@@ -50,7 +50,10 @@ FOLDER=`cat "$1"`
 ## notes
 
 - my goal was to make quake mods and mission packs loadable in ES -- a la doom
-- secondary goal is to make it easier to load them than creating a whole .sh file to load the binary and point it to the correct folder
+- secondary goal is to avoid using .sh files, instead opting for a config-driven system for two reasons:
+    - with .sh files you have to know the command options and remember where binary files live
+        - you still need to know the config format but .sh files can be way more complex and esoteric
+    - if the binary or core files move for whatever reason, then all your .sh files are broken
 - I plan on doing something similar for doom where you can define .wad and .pk3 files in a text file instead of copying a .sh file around
 - of course theme packs will probably have to be updated to include this new "system"
     - I didn't consider this to be a huge downside, since most ES themes don't contain pico-8 either
