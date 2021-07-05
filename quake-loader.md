@@ -26,7 +26,7 @@ FOLDER=`cat "$1"`
 3) add a folder `quake` into `/roms`
 4) add `id1` folder with the shareware pak0.pak into `/roms/quake`
     - you can grab this file from `/roms/ports/quake/quakepaks`
-    - folder name is important: mods will look for this folder
+    - this folder name is important: mods will look for this folder
 5) add a `Quake (shareware).q1` text file that only contains the string `id1` to `/roms/quake`
 
 ---
