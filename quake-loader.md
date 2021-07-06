@@ -28,8 +28,7 @@ FOLDER=`cat "$1"`
     - you can grab this file from `/roms/ports/quake/quakepaks`
     - this folder name is important: mods will look for this folder
 5) add a `Quake (shareware).q1` text file that only contains the string `id1` to `/roms/quake`
-6) optional: create a new theme definition for quake
-    - I haven't done this yet so I can't post post a walkthrough for this
+6) optional: create a new theme card for quake
 
 ---
 
