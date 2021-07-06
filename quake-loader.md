@@ -30,15 +30,11 @@ FOLDER=`cat "$1"`
 5) add a `Quake (shareware).q1` text file that only contains the string `id1` to `/roms/quake`
 6) optional: create a new theme card for quake (see below)
 
----
-
 ## how to upgrade to full version
 
 1) add `pak1.pak` and any `music` folder to `/roms/quake/id1`
 2) rename `Quake (shareware).q1` to `Quake (full game).q1`
     - this step is not _required_ but it makes the game list look better
-
----
 
 ## how to add mission packs and mods
 
@@ -48,15 +44,11 @@ FOLDER=`cat "$1"`
     - e.g. `/roms/quake/Dissolution of Eternity.quake` file with the text `rogue`
 3) restart emulationstation
 
----
-
 ## how to make a new theme card
 
 1) find your theme `/etc/emulationstation/themes/<your theme>/`
 2) copy an existing system to a new folder `quake`
 3) modify the image(s) to have a quake theme
-
----
 
 ## notes
 
