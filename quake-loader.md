@@ -48,7 +48,7 @@ FOLDER=`cat "$1"`
 
 1) find your theme `/etc/emulationstation/themes/<your theme>/`
 2) copy an existing system to a new folder `quake`
-3) modify the image(s) to have a quake theme
+3) modify the image(s) using gimp or photoshop to have a quake theme
 
 ## notes
 
