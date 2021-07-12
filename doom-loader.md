@@ -13,7 +13,7 @@
     - add `.doom` and `.DOOM` to the `<extensions>` element
 
 2) modify add a .sh file `/usr/local/bin/doom.sh`:
-    - *NOTE:* this will require sudo permissions
+    - **NOTE:** this will require sudo permissions
     - add the following code before the `else` line:
 
 ```
