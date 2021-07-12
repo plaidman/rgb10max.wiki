@@ -1,3 +1,14 @@
+## notes
+
+- my goal was to make quake mods and mission packs loadable in ES -- a la doom
+- secondary goal is to avoid using .sh files, instead opting for a config-driven system for two reasons:
+    - with .sh files you have to look up the command options and remember where binary files live
+        - you still need to look up the config format but .sh files can be way more complex and esoteric
+    - if the binary or core files move for whatever reason, then all your .sh files are broken
+- I plan on doing something similar for doom where you can define .wad and .pk3 files in a text file instead of copying a .sh file around
+- of course theme packs will probably have to be updated to include this new "system"
+    - I didn't consider this to be a huge downside, since most ES themes don't contain pico-8 either
+
 ## how to use
 
 1) add an entry into `/etc/emulationstation/es_systems.cfg`:
@@ -50,14 +61,3 @@ FOLDER=`cat "$1"`
 1) find your theme `/etc/emulationstation/themes/<your theme>/`
 2) copy an existing system to a new folder `quake`
 3) modify the image(s) using gimp or photoshop to have a quake theme
-
-## notes
-
-- my goal was to make quake mods and mission packs loadable in ES -- a la doom
-- secondary goal is to avoid using .sh files, instead opting for a config-driven system for two reasons:
-    - with .sh files you have to look up the command options and remember where binary files live
-        - you still need to look up the config format but .sh files can be way more complex and esoteric
-    - if the binary or core files move for whatever reason, then all your .sh files are broken
-- I plan on doing something similar for doom where you can define .wad and .pk3 files in a text file instead of copying a .sh file around
-- of course theme packs will probably have to be updated to include this new "system"
-    - I didn't consider this to be a huge downside, since most ES themes don't contain pico-8 either
