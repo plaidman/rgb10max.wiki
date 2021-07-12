@@ -1,7 +1,7 @@
 ## notes
 
 - my goal was to make quake mods and mission packs loadable in ES -- a la doom
-- secondary goal is to avoid using .sh files, instead opting for a config-driven system for two reasons:
+- my secondary goal is to avoid using .sh files, instead opting for a config-driven system for two reasons:
     - with .sh files you have to look up the command options and remember where binary files live
         - you still need to look up the config format but .sh files can be way more complex and esoteric
     - if the binary or core files move for whatever reason, then all your .sh files are broken
