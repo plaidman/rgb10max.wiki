@@ -9,7 +9,7 @@
 - of course theme packs will probably have to be updated to include this new "system"
     - I didn't consider this to be a huge downside, since most ES themes don't contain pico-8 either
 
-## how to use
+## setup the scripts
 
 1) add an entry into `/etc/emulationstation/es_systems.cfg`:
 
@@ -18,7 +18,7 @@
       <name>Quake</name>
       <fullname>Quake</fullname>
       <path>/roms/quake/</path>
-      <extension>.quake .q1</extension>
+      <extension>.quake</extension>
       <command>perfmax; /usr/local/bin/quake.sh %ROM%; perfnorm</command>
       <platform>ports</platform>
       <theme>quake</theme>
@@ -26,7 +26,7 @@
 ```
 
 2) add a .sh file `/usr/local/bin/quake.sh`:
-    - NOTE: this will require sudo permissions to write to this directory
+    - **NOTE:** this will require sudo permissions to write to this directory
 
 ```
 #!/bin/bash
@@ -39,20 +39,20 @@ FOLDER=`cat "$1"`
 4) add `id1` folder with the shareware pak0.pak into `/roms/quake`
     - you can grab this file from `/roms/ports/quake/quakepaks`
     - this folder name is important: mods will look for this folder
-5) add a `Quake (shareware).q1` text file that only contains the string `id1` to `/roms/quake`
+5) add a `Quake (shareware).quake` text file that only contains the string `id1` to `/roms/quake`
 6) optional: create a new theme card for quake (see below)
 
 ## how to upgrade to full version
 
 1) add `pak1.pak` and any `music` folder to `/roms/quake/id1`
-2) rename `Quake (shareware).q1` to `Quake (full game).q1`
-    - this step is not _required_ but it makes the game list look better
+2) rename `Quake (shareware).quake` to `Quake (full game).quake`
+    - this step is not *required* but it makes the game list look better
 
 ## how to add mission packs and mods
 
 1) add your mission pack or mod folder into `/roms/quake` that contains your pak files and music files
     - e.g. `/roms/quake/rogue`
-2) create a `<modname>.q1` text file that contains the name of the folder
+2) create a `<modname>.quake` text file that contains the name of the folder
     - e.g. `/roms/quake/Dissolution of Eternity.quake` file with the text `rogue`
 3) restart emulationstation
 
