@@ -10,7 +10,7 @@
 ## setup the scripts
 
 1) modify the `doom` entry in `/etc/emulationstation/es_systems.cfg`:
-    - add `.doom` and `.DOOM` to the `<extensions>` element
+    - add `.doom` to the `<extensions>` element
 
 2) modify add a .sh file `/usr/local/bin/doom.sh`:
     - **NOTE:** this will require sudo permissions
