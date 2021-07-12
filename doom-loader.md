@@ -4,8 +4,8 @@
     - .sh files can be esoteric and hard to remember the options
     - they can be broken if the lzdoom binary file moves
 - my secondary goal was to include some unsupported features that are missing in 351elec
-    - .deh files, config files, and save folders
-- preserve the ability to load the .sh and .wad files in the doom folder
+    - .deh files, config files, and save folders are not supported in 351 elec
+- I also wanted to preserve the ability to load the .sh and .wad files in the doom folder so I won't break backwards compatibility
 
 ## setup the scripts
 
@@ -55,13 +55,11 @@ The values (on the right of the `=`) all point to files or folders relative to t
 
 The keys (on the left of the `=`) can be the following:
 
-```
-IWAD: the .wad file that is used for the base of the game
-MOD: (optional) one or many .wad or .pk3 files for the mod. *order is preserved*
-DEH: (optional) one or many .deh files for the mod. *order is preserved*
-CONF: (optional) a .ini file if the mod needs an alternate config
-SAVE: (optional) a folder where the saves will be stored for this mod
-```
+- **IWAD**: the .wad file that is used for the base of the game
+- **MOD**: (optional) one or many .wad or .pk3 files for the mod. *order is preserved*
+- **DEH**: (optional) one or many .deh files for the mod. *order is preserved*
+- **CONF**: (optional) a .ini file if the mod needs an alternate config
+- **SAVE**: (optional) a folder where the saves will be stored for this mod
 
 ## optional changes
 
