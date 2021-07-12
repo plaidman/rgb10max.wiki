@@ -15,6 +15,7 @@
 ```
 
 2) add a .sh file `/usr/local/bin/quake.sh`:
+    - NOTE: this will require sudo permissions
 
 ```
 #!/bin/bash
