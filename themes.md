@@ -22,7 +22,7 @@ default RetroOZ themes
     - some good layouts in settings, nice videos
     - maybe find sharper versions of backgrounds
 - C retrooz
-    - nice aesthetic, nice videos
+    - nice videos, W A V E
     - maybe a bit too colorful, distracting, samey
 - C gbz35 dark/light mode
     - simple but interesting views
