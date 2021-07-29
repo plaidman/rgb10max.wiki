@@ -1,30 +1,34 @@
-default RetroOZ themes
+tested
 - A epicmax cody
     - https://github.com/CodyV59/es-theme-EPICMAX-CODY-RGB10MAX
     - nice system view
     - video/boxart is huge but partially obscured by background
 - A thera-ntfs carbon
-    - use packaged version or find a new source
-        - jetup version is not crisp
+    - https://github.com/EmuELEC/es-theme-EmuELEC-carbon
     - interesting layout
     - lots of settings to tweak
+- A pixel
+    - https://github.com/plaidman/es-theme-pixel
+    - interesting theme, good layouts, good videos
 - B+ art book 3:2
     - github?
         - jetup link is fuzzy and stretched
         - packaged version doesn't have fullscreen art
+        - sagaart?
     - layout is OK after tweaking settings, great videos
 - B nes box
     - https://github.com/Jetup13/es-theme-nes-box
     - ok system layout, simple game layout
 - B minimal
     - https://github.com/Jetup13/es-theme-minimal-arkos
-        - jetup version is way better than packaged version
     - some good layouts in settings, nice videos
     - maybe find sharper versions of backgrounds
 - C retrooz
+    - packaged with retrooz
     - nice videos, W A V E
     - maybe a bit too colorful, distracting, samey
 - C gbz35 dark/light mode
+    - packaged with retrooz
     - simple but interesting views
     - game select will need to be tweaked for bigger videos
     - backgrounds are stretched
@@ -32,6 +36,10 @@ default RetroOZ themes
     - https://github.com/Jetup13/es-theme-switch
     - fun layouts, tons of settings to tweak
     - system/game transition can be weird
+- C cody flux
+    - https://github.com/CodyV59/es-theme-CODY-FLUX
+    - simple but interesting theme
+    - background needs to be fixed
 - D dosirakf
     - boring layouts
 - D freeplay
@@ -41,33 +49,27 @@ default RetroOZ themes
 - D super retro oga
     - boring system view, nice video
 
-Other
-- GOOD pixel
-    - https://github.com/plaidman/es-theme-pixel
-    - interesting theme, good layouts, good videos
-- banner ogs-max
-    - supported
-- cody flux
-    - untested
+to test
 - epicnoir
     - untested
+- banner ogs-max
 - saga art book
-    - supported
 - saga box
-    - supported
 - saga crystal
-    - supported
 - saga modern
-    - supported
 - saga nx
-    - supported
 - saga paragon
-    - supported
 - saga slice
-    - supported
 - saga world
-    - supported
 
+to download
+- emuelec themes
+    - from github
+    - from their ogs image
+- fabricecaruso minimal
+    - https://github.com/fabricecaruso/es-theme-minimal
+- lilbud minimal
+    - https://github.com/lilbud/es-theme-minimal
 - nes mini
 - floyd
 - gpi cosmic rise
