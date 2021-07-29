@@ -3,14 +3,15 @@ default RetroOZ themes
     - https://github.com/CodyV59/es-theme-EPICMAX-CODY-RGB10MAX
     - nice system view
     - video/boxart is huge but partially obscured by background
-- GOOD gbz35 dark/light mode
-    - https://github.com/Jetup13/es-theme-gbz35_mod
-    - simple but interesting views
-    - game select will need to be tweaked for bigger videos
 - GOOD thera-ntfs carbon
     - https://github.com/Jetup13/es-theme-arkos-carbon
     - interesting layout
     - lots of settings to tweak
+- OK gbz35 dark/light mode
+    - https://github.com/Jetup13/es-theme-gbz35_mod
+    - backgrounds are stretched
+    - simple but interesting views
+    - game select will need to be tweaked for bigger videos
 - OK switch
     - https://github.com/Jetup13/es-theme-switch
     - fun layouts, system/game transition can be weird
