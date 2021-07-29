@@ -17,6 +17,7 @@ default RetroOZ themes
     - tons of settings to tweak
 - OK nes box
     - https://github.com/Jetup13/es-theme-nes-box
+    - Jetup's isn't great for widescreen
     - ok system layout, boring game layout, OK video size
 - OK retrooz
     - colorful but samey, nice videos
