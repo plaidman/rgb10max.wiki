@@ -1,46 +1,79 @@
 default RetroOZ themes
-- GOOD epicmax cody
+- A epicmax cody
     - https://github.com/CodyV59/es-theme-EPICMAX-CODY-RGB10MAX
     - nice system view
     - video/boxart is huge but partially obscured by background
-- GOOD thera-ntfs carbon
-    - https://github.com/Jetup13/es-theme-arkos-carbon
+- A thera-ntfs carbon
+    - use packaged version or find a new source
+        - jetup version is not crisp
     - interesting layout
     - lots of settings to tweak
-- OK gbz35 dark/light mode
-    - https://github.com/Jetup13/es-theme-gbz35_mod
-    - backgrounds are stretched
+- B+ art book 3:2
+    - github?
+        - jetup link is fuzzy and stretched
+        - packaged version doesn't have fullscreen art
+    - layout is OK after tweaking settings, great videos
+- B nes box
+    - https://github.com/Jetup13/es-theme-nes-box
+    - ok system layout, simple game layout
+- B minimal
+    - https://github.com/Jetup13/es-theme-minimal-arkos
+        - jetup version is way better than packaged version
+    - some good layouts in settings, nice videos
+    - maybe find sharper versions of backgrounds
+- C retrooz
+    - nice aesthetic, nice videos
+    - maybe a bit too colorful, distracting, samey
+- C gbz35 dark/light mode
     - simple but interesting views
     - game select will need to be tweaked for bigger videos
-- OK switch
+    - backgrounds are stretched
+- C switch
     - https://github.com/Jetup13/es-theme-switch
-    - fun layouts, system/game transition can be weird
-    - tons of settings to tweak
-- OK nes box
-    - https://github.com/Jetup13/es-theme-nes-box
-    - Jetup's isn't great for widescreen
-    - ok system layout, boring game layout, OK video size
-- OK retrooz
-    - colorful but samey, nice videos
-- OK art book 3:2
-    - https://github.com/Jetup13/es-theme-art-book-3-2
-    - layout is OK after tweaking settings, great videos
-- dosirakf
+    - fun layouts, tons of settings to tweak
+    - system/game transition can be weird
+- D dosirakf
     - boring layouts
-- freeplay
-    - https://github.com/Jetup13/es-theme-freeplay
+- D freeplay
     - ugly layout, tiny video
-- handheld simple
+- D handheld simple
     - interesting views, tiny video
-- minimal
-    - https://github.com/Jetup13/es-theme-minimal-arkos
-    - boring layouts, video in background
-- super retro oga
+- D super retro oga
     - boring system view, nice video
-
-Jetup
 
 Other
 - GOOD pixel
     - https://github.com/plaidman/es-theme-pixel
-    - very interesting theme, good layout, good videos
+    - interesting theme, good layouts, good videos
+- banner ogs-max
+    - supported
+- cody flux
+    - untested
+- epicnoir
+    - untested
+- saga art book
+    - supported
+- saga box
+    - supported
+- saga crystal
+    - supported
+- saga modern
+    - supported
+- saga nx
+    - supported
+- saga paragon
+    - supported
+- saga slice
+    - supported
+- saga world
+    - supported
+
+- nes mini
+- floyd
+- gpi cosmic rise
+- magazine madness
+- minilumi
+- gpi super sweet
+- gpi circuit
+- solo horizontal
+- luminous
