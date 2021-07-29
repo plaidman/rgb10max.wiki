@@ -1,5 +1,5 @@
 tested
-- A epicmax cody
+- A epicmax
     - https://github.com/CodyV59/es-theme-EPICMAX-CODY-RGB10MAX
     - nice system view
     - video/boxart is huge but partially obscured by background
