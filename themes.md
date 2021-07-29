@@ -1,5 +1,6 @@
 default RetroOZ themes
 - GOOD epicmax cody
+    - https://github.com/CodyV59/es-theme-EPICMAX-CODY-RGB10MAX
     - nice system view
     - video/boxart is huge but partially obscured by background
 - GOOD gbz35 dark/light mode
