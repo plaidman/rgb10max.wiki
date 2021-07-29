@@ -3,7 +3,7 @@ tested
     - https://github.com/CodyV59/es-theme-EPICMAX-CODY-RGB10MAX
     - nice system view
     - video/boxart is huge but partially obscured by background
-- A thera-ntfs carbon
+- A carbon
     - https://github.com/EmuELEC/es-theme-EmuELEC-carbon
     - interesting layout
     - lots of settings to tweak
