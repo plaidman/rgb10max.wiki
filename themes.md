@@ -1,28 +1,64 @@
 tested
-- A epicmax
-    - https://github.com/CodyV59/es-theme-EPICMAX-CODY-RGB10MAX
-    - nice system view
-    - video/boxart is huge but partially obscured by background
-- A carbon
-    - https://github.com/EmuELEC/es-theme-EmuELEC-carbon
-    - interesting layout
-    - lots of settings to tweak
+- A chicuelo
+    - https://github.com/chicueloarcade/es-theme-Chicuelo
+    - interesting layouts and images
+- A crystal
+    - https://github.com/dm2912/Crystal
+    - lots of options, interesting layouts, nice game select
+- A solo
+    - https://github.com/fagnerpc/Alekfull-SOLO
+    - interesting theme, nice layout, nice video
+- A epicnoir
+    - https://github.com/c64-dev/es-theme-epicnoir
+    - interesting layout, great big videos, unobstructed
 - A pixel
     - https://github.com/plaidman/es-theme-pixel
     - interesting theme, good layouts, good videos
-- B+ art book 3:2
-    - github?
-        - jetup link is fuzzy and stretched
-        - packaged version doesn't have fullscreen art
-        - sagaart?
-    - layout is OK after tweaking settings, great videos
-- B nes box
-    - https://github.com/Jetup13/es-theme-nes-box
-    - ok system layout, simple game layout
+- A saga artbook
+    - https://github.com/Jetup13/es-theme-sagaartbook
+    - great layout with settings tweaks, nice big video
+- A carbon
+    - https://github.com/EmuELEC/es-theme-EmuELEC-carbon
+    - interesting layout - console backgrounds
+    - lots of settings to tweak
+- B alekfull
+    - https://github.com/EmuELEC/es-theme-alekfull-EmueELEC
+    - interesting, varied backgrounds, game select works
+    - some lag loading bg images, may need to be scaled down
+- B epicmax
+    - https://github.com/CodyV59/es-theme-EPICMAX-CODY-RGB10MAX
+    - nice system view
+    - video/boxart is huge but partially obscured by background
 - B minimal
-    - https://github.com/Jetup13/es-theme-minimal-arkos
+    - https://github.com/fabricecaruso/es-theme-minimal
     - some good layouts in settings, nice videos
     - maybe find sharper versions of backgrounds
+- B saga box
+    - https://github.com/Jetup13/es-theme-sagabox
+    - ok system layout, simple game layout, nice big video
+- C+ floyd
+    - https://github.com/RetroHursty69/es-theme-floyd
+    - interesting theme
+    - clearly made for 1080+ res, scaling is a bit weird
+    - maybe I can scale down the images a bit in gimp
+- C+ magazine madness
+    - https://github.com/RetroHursty69/es-theme-magazinemadnessgamehat
+    - system screen is made for 1080+ res, maybe scale down in gimp
+    - game list is good, nice videos
+- C roleta
+    - https://github.com/EmuELEC/es-theme-EmuELEC-Roleta
+    - style works, colorful but not varied
+- C fundamental
+    - https://github.com/EmuELEC/es-theme-EmuELEC-fundamental
+    - theme works but it's not super interesting
+- C supersweet
+    - https://github.com/EmuELEC/es-theme-supersweet-EmuELEC
+    - nice system select
+    - game select screen is tiny and hard to read- D new
+- C nes mini
+    - https://github.com/ruckage/es-theme-nes-mini
+    - fun theme
+    - text is unevenly scaled, video kinda small, game list needs fixing
 - C retrooz
     - packaged with retrooz
     - nice videos, W A V E
@@ -32,6 +68,15 @@ tested
     - simple but interesting views
     - game select will need to be tweaked for bigger videos
     - backgrounds are stretched
+- C luminous
+    - https://github.com/ehettervik/es-theme-luminous
+    - gbz35 but with non-stretched background
+    - game list is beautiful
+    - though background doesn't change between systems
+- C saga modern
+    - https://github.com/Jetup13/es-theme-sagamodern
+    - simple but interesting, big videos
+    - background doesn't pop, made for fullscreen
 - C switch
     - https://github.com/Jetup13/es-theme-switch
     - fun layouts, tons of settings to tweak
@@ -40,42 +85,25 @@ tested
     - https://github.com/CodyV59/es-theme-CODY-FLUX
     - simple but interesting theme
     - background needs to be fixed
+- D banner ogs-max
 - D dosirakf
-    - boring layouts
 - D freeplay
-    - ugly layout, tiny video
 - D handheld simple
-    - interesting views, tiny video
 - D super retro oga
-    - boring system view, nice video
+- D saga crystal
+- D saga nx
+- D saga paragon
+- D saga slice
+- D saga world
+- D minilumi
+- D gpi cosmic rise
+- D gpi super sweet
+- D gpi circuit
+- D solo horizontal
 
-to test
-- epicnoir
-    - untested
-- banner ogs-max
-- saga art book
-- saga box
-- saga crystal
-- saga modern
-- saga nx
-- saga paragon
-- saga slice
-- saga world
-
-to download
-- emuelec themes
-    - from github
-    - from their ogs image
-- fabricecaruso minimal
-    - https://github.com/fabricecaruso/es-theme-minimal
-- lilbud minimal
-    - https://github.com/lilbud/es-theme-minimal
-- nes mini
-- floyd
-- gpi cosmic rise
-- magazine madness
-- minilumi
-- gpi super sweet
-- gpi circuit
-- solo horizontal
-- luminous
+todo:
+- D spin
+- D clean style
+- D supreme
+- D minimal
+- D neon overdrive
