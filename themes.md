@@ -1,8 +1,6 @@
 great:
 - [chicuelo](https://github.com/chicueloarcade/es-theme-Chicuelo)
     - interesting layouts and images
-- [crystal](https://github.com/dm2912/Crystal)
-    - lots of options, interesting layouts, nice game select
 - [solo](https://github.com/fagnerpc/Alekfull-SOLO)
     - interesting theme, nice layout, nice video
 - [epicnoir](https://github.com/c64-dev/es-theme-epicnoir)
