@@ -1,109 +1,108 @@
-tested
-- A chicuelo
-    - https://github.com/chicueloarcade/es-theme-Chicuelo
+- [chicuelo](https://github.com/chicueloarcade/es-theme-Chicuelo)
+    - A
     - interesting layouts and images
-- A crystal
-    - https://github.com/dm2912/Crystal
+- [crystal](https://github.com/dm2912/Crystal)
+    - A
     - lots of options, interesting layouts, nice game select
-- A solo
-    - https://github.com/fagnerpc/Alekfull-SOLO
+- [solo](https://github.com/fagnerpc/Alekfull-SOLO)
+    - A
     - interesting theme, nice layout, nice video
-- A epicnoir
-    - https://github.com/c64-dev/es-theme-epicnoir
+- [epicnoir](https://github.com/c64-dev/es-theme-epicnoir)
+    - A
     - interesting layout, great big videos, unobstructed
-- A pixel
-    - https://github.com/plaidman/es-theme-pixel
+- [pixel](https://github.com/plaidman/es-theme-pixel)
+    - A
     - interesting theme, good layouts, good videos
-- A saga artbook
-    - https://github.com/Jetup13/es-theme-sagaartbook
+- [saga artbook](https://github.com/Jetup13/es-theme-sagaartbook)
+    - A
     - great layout with settings tweaks, nice big video
-- A carbon
-    - https://github.com/EmuELEC/es-theme-EmuELEC-carbon
+- [carbon](https://github.com/EmuELEC/es-theme-EmuELEC-carbon)
+    - A
     - interesting layout - console backgrounds
     - lots of settings to tweak
-- B alekfull
-    - https://github.com/EmuELEC/es-theme-alekfull-EmueELEC
+- [alekfull](https://github.com/EmuELEC/es-theme-alekfull-EmueELEC)
+    - B
     - interesting, varied backgrounds, game select works
     - some lag loading bg images, may need to be scaled down
-- B epicmax
-    - https://github.com/CodyV59/es-theme-EPICMAX-CODY-RGB10MAX
+- [epicmax](https://github.com/CodyV59/es-theme-EPICMAX-CODY-RGB10MAX)
+    - B
     - nice system view
     - video/boxart is huge but partially obscured by background
-- B minimal
-    - https://github.com/fabricecaruso/es-theme-minimal
+- [minimal](https://github.com/fabricecaruso/es-theme-minimal)
+    - B
     - some good layouts in settings, nice videos
     - maybe find sharper versions of backgrounds
-- B saga box
-    - https://github.com/Jetup13/es-theme-sagabox
+- [saga box](https://github.com/Jetup13/es-theme-sagabox)
+    - B
     - ok system layout, simple game layout, nice big video
-- C+ floyd
-    - https://github.com/RetroHursty69/es-theme-floyd
+- [floyd](https://github.com/RetroHursty69/es-theme-floyd)
+    - C+
     - interesting theme
     - clearly made for 1080+ res, scaling is a bit weird
     - maybe I can scale down the images a bit in gimp
-- C+ magazine madness
-    - https://github.com/RetroHursty69/es-theme-magazinemadnessgamehat
+- [magazine madness](https://github.com/RetroHursty69/es-theme-magazinemadnessgamehat)
+    - C+
     - system screen is made for 1080+ res, maybe scale down in gimp
     - game list is good, nice videos
-- C roleta
-    - https://github.com/EmuELEC/es-theme-EmuELEC-Roleta
+- [roleta](https://github.com/EmuELEC/es-theme-EmuELEC-Roleta)
+    - C
     - style works, colorful but not varied
-- C fundamental
-    - https://github.com/EmuELEC/es-theme-EmuELEC-fundamental
+- [fundamental](https://github.com/EmuELEC/es-theme-EmuELEC-fundamental)
+    - C
     - theme works but it's not super interesting
-- C supersweet
-    - https://github.com/EmuELEC/es-theme-supersweet-EmuELEC
+- [supersweet](https://github.com/EmuELEC/es-theme-supersweet-EmuELEC)
+    - C
     - nice system select
     - game select screen is tiny and hard to read- D new
-- C nes mini
-    - https://github.com/ruckage/es-theme-nes-mini
+- [nes mini](https://github.com/ruckage/es-theme-nes-mini)
+    - C
     - fun theme
     - text is unevenly scaled, video kinda small, game list needs fixing
-- C retrooz
-    - packaged with retrooz
+- retrooz
+    - C
     - nice videos, W A V E
     - maybe a bit too colorful, distracting, samey
-- C gbz35 dark/light mode
-    - packaged with retrooz
+- gbz35 dark/light mode
+    - C
     - simple but interesting views
     - game select will need to be tweaked for bigger videos
     - backgrounds are stretched
-- C luminous
-    - https://github.com/ehettervik/es-theme-luminous
+- [luminous](https://github.com/ehettervik/es-theme-luminous)
+    - C
     - gbz35 but with non-stretched background
     - game list is beautiful
     - though background doesn't change between systems
-- C saga modern
-    - https://github.com/Jetup13/es-theme-sagamodern
+- [saga modern](https://github.com/Jetup13/es-theme-sagamodern)
+    - C
     - simple but interesting, big videos
     - background doesn't pop, made for fullscreen
-- C switch
-    - https://github.com/Jetup13/es-theme-switch
+- [switch](https://github.com/Jetup13/es-theme-switch)
+    - C
     - fun layouts, tons of settings to tweak
     - system/game transition can be weird
-- C cody flux
-    - https://github.com/CodyV59/es-theme-CODY-FLUX
+- [cody flux](https://github.com/CodyV59/es-theme-CODY-FLUX)
+    - C
     - simple but interesting theme
     - background needs to be fixed
-- D banner ogs-max
-- D dosirakf
-- D freeplay
-- D handheld simple
-- D super retro oga
-- D saga crystal
-- D saga nx
-- D saga paragon
-- D saga slice
-- D saga world
-- D minilumi
-- D gpi cosmic rise
-- D gpi super sweet
-- D gpi circuit
-- D solo horizontal
 
-todo:
-- D spin
-- D clean style
-- D supreme
-- D minimal
-- D neon overdrive
+not great
+- banner ogs-max
+- dosirakf
+- freeplay
+- handheld simple
+- super retro oga
+- saga crystal
+- saga nx
+- saga paragon
+- saga slice
+- saga world
+- minilumi
+- gpi cosmic rise
+- gpi super sweet
+- gpi circuit
+- solo horizontal
+- spin
+- clean style
+- supreme
+- minimal
+- neon overdrive
