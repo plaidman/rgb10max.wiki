@@ -77,6 +77,7 @@ bad
 - saga slice
 - saga world
 - minilumi
+- crystal
 - gpi cosmic rise
 - gpi super sweet
 - gpi circuit
