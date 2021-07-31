@@ -64,6 +64,9 @@ OK:
 - [cody flux](https://github.com/CodyV59/es-theme-CODY-FLUX)
     - simple but interesting theme
     - background needs to be fixed
+- [crystal](https://github.com/dm2912/Crystal)
+    - works OK
+    - problems transferring files to the device
 
 bad
 - banner ogs-max
@@ -77,7 +80,6 @@ bad
 - saga slice
 - saga world
 - minilumi
-- crystal
 - gpi cosmic rise
 - gpi super sweet
 - gpi circuit
