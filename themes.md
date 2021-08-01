@@ -1,30 +1,35 @@
 great:
 - [chicuelo](https://github.com/chicueloarcade/es-theme-Chicuelo)
     - interesting layouts and images
-- [solo](https://github.com/fagnerpc/Alekfull-SOLO)
-    - interesting theme, nice layout, nice video
-- [epicnoir](https://github.com/c64-dev/es-theme-epicnoir)
-    - interesting layout, great big videos, unobstructed
-- [pixel](https://github.com/plaidman/es-theme-pixel)
-    - interesting theme, good layouts, good videos
-- [saga artbook](https://github.com/Jetup13/es-theme-sagaartbook)
-    - great layout with settings tweaks, nice big video
+    - _images flash, may need to scale them down to 480p_
 - [carbon](https://github.com/EmuELEC/es-theme-EmuELEC-carbon)
     - interesting layout - console backgrounds
     - lots of settings to tweak
-
-good:
+    - _images flash, may need to scale them down to 480p_
+- [pixel](https://github.com/plaidman/es-theme-pixel)
+    - interesting theme, good layouts, good videos
+- [saga box](https://github.com/Jetup13/es-theme-sagabox)
+    - ok system layout, simple game layout, nice big video
+    - _remove some repetitive characters_
 - [alekfull](https://github.com/EmuELEC/es-theme-alekfull-EmueELEC)
     - interesting, varied backgrounds, game select works
-    - some lag loading bg images, may need to be scaled down
+    - _some lag loading bg images, may need to be scaled down_
+
+good:
+- [saga artbook](https://github.com/Jetup13/es-theme-sagaartbook)
+    - great layout with settings tweaks, nice big video
+- [epicnoir](https://github.com/c64-dev/es-theme-epicnoir)
+    - interesting layout, great big videos, unobstructed
+    - weird breakdown of system title (nds vs snes vs nes vs vb)
+- [solo](https://github.com/fagnerpc/Alekfull-SOLO)
+    - interesting theme, nice layout, nice video
+    - alekful branding, hard to do missing themes
 - [epicmax](https://github.com/CodyV59/es-theme-EPICMAX-CODY-RGB10MAX)
     - nice system view
     - video/boxart is huge but partially obscured by background
+    - weird breakdown of system title (nds vs snes vs nes vs vb)
 - [minimal](https://github.com/fabricecaruso/es-theme-minimal)
     - some good layouts in settings, nice videos
-    - maybe find sharper versions of backgrounds
-- [saga box](https://github.com/Jetup13/es-theme-sagabox)
-    - ok system layout, simple game layout, nice big video
 
 OK:
 - [floyd](https://github.com/RetroHursty69/es-theme-floyd)
