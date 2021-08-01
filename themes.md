@@ -18,6 +18,7 @@ great:
 good:
 - [saga artbook](https://github.com/Jetup13/es-theme-sagaartbook)
     - great layout with settings tweaks, nice big video
+    - missing themes, tools, options needs a better background
 - [epicnoir](https://github.com/c64-dev/es-theme-epicnoir)
     - interesting layout, great big videos, unobstructed
     - weird breakdown of system title (nds vs snes vs nes vs vb)
