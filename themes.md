@@ -31,6 +31,7 @@ good:
     - weird breakdown of system title (nds vs snes vs nes vs vb)
 - [minimal](https://github.com/fabricecaruso/es-theme-minimal)
     - some good layouts in settings, nice videos
+    - none of the systems have system-specific themes
 
 OK:
 - [floyd](https://github.com/RetroHursty69/es-theme-floyd)
