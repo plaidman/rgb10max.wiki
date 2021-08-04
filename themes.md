@@ -2,7 +2,7 @@ great:
 - [chicuelo](https://github.com/chicueloarcade/es-theme-Chicuelo)
     - interesting layouts and images
     - _images flash, may need to scale them down to 480p_
-- [pixel-next](https://github.com/SamYStudiO/es-theme-next-pixel/releases)
+- [next-pixel](https://github.com/SamYStudiO/es-theme-next-pixel/releases)
     - great backgrounds, lots of options
     - _remove game image when video loads_
 - [carbon](https://github.com/EmuELEC/es-theme-EmuELEC-carbon)
