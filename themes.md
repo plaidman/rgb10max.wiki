@@ -11,17 +11,17 @@ great:
     - _images flash, may need to scale them down to 480p_
 - [pixel](https://github.com/plaidman/es-theme-pixel)
     - interesting theme, good layouts, good videos
-- [saga box](https://github.com/Jetup13/es-theme-sagabox)
-    - ok system layout, simple game layout, nice big video
-    - _remove some repetitive characters_
 - [alekfull](https://github.com/EmuELEC/es-theme-alekfull-EmueELEC)
     - interesting, varied backgrounds, game select works
     - _some lag loading bg images, may need to be scaled down_
 
 good:
+- [saga box](https://github.com/Jetup13/es-theme-sagabox)
+    - ok system layout, simple game layout, nice big video
+    - some of the system view characters are repetitive
 - [saga artbook](https://github.com/Jetup13/es-theme-sagaartbook)
     - great layout with settings tweaks, nice big video
-    - missing themes, tools, options needs a better background
+    - tools and options needs a better background
 - [epicnoir](https://github.com/c64-dev/es-theme-epicnoir)
     - interesting layout, great big videos, unobstructed
     - weird breakdown of system title (nds vs snes vs nes vs vb)
