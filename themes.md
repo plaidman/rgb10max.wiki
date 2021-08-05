@@ -28,10 +28,6 @@ good:
 - [solo](https://github.com/fagnerpc/Alekfull-SOLO)
     - interesting theme, nice layout, nice video
     - alekful branding, hard to do missing themes
-- [epicmax](https://github.com/CodyV59/es-theme-EPICMAX-CODY-RGB10MAX)
-    - nice system view
-    - video/boxart is huge but partially obscured by background
-    - weird breakdown of system title (nds vs snes vs nes vs vb)
 - [minimal](https://github.com/fabricecaruso/es-theme-minimal)
     - some good layouts in settings, nice videos
     - none of the systems have system-specific themes
@@ -40,6 +36,10 @@ OK:
 - [snes mini](https://github.com/ruckage/es-theme-snes-mini)
     - fun theme, lots of options
     - uneven blocky scaling, options must be manually applied
+- [epicmax](https://github.com/CodyV59/es-theme-EPICMAX-CODY-RGB10MAX)
+    - nice system view
+    - video/boxart is huge but partially obscured by background
+    - weird breakdown of system title (nds vs snes vs nes vs vb)
 - [floyd](https://github.com/RetroHursty69/es-theme-floyd)
     - interesting theme
     - clearly made for 1080+ res, scaling is a bit weird
