@@ -37,6 +37,9 @@ good:
     - none of the systems have system-specific themes
 
 OK:
+- [snes mini](https://github.com/ruckage/es-theme-snes-mini)
+    - fun theme, lots of options
+    - uneven blocky scaling, options must be manually applied
 - [floyd](https://github.com/RetroHursty69/es-theme-floyd)
     - interesting theme
     - clearly made for 1080+ res, scaling is a bit weird
@@ -51,9 +54,6 @@ OK:
 - [supersweet](https://github.com/EmuELEC/es-theme-supersweet-EmuELEC)
     - nice system select
     - game select screen is tiny and hard to read- D new
-- [snes mini](https://github.com/ruckage/es-theme-snes-mini)
-    - fun theme
-    - uneven blocky scaling
 - retrooz
     - nice videos, W A V E
     - maybe a bit too colorful, distracting, samey
