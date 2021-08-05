@@ -22,7 +22,7 @@ good:
 - [saga artbook](https://github.com/Jetup13/es-theme-sagaartbook)
     - great layout with settings tweaks, nice big video
     - tools and options needs a better background
-- [epicnoir](https://github.com/c64-dev/es-theme-epicnoir)
+- [epic-noir](https://github.com/c64-dev/es-theme-epicnoir)
     - interesting layout, great big videos, unobstructed
     - weird breakdown of system title (nds vs snes vs nes vs vb)
 - [solo](https://github.com/fagnerpc/Alekfull-SOLO)
@@ -36,7 +36,7 @@ OK:
 - [snes mini](https://github.com/ruckage/es-theme-snes-mini)
     - fun theme, lots of options
     - uneven blocky scaling, options must be manually applied
-- [epicmax](https://github.com/CodyV59/es-theme-EPICMAX-CODY-RGB10MAX)
+- [epic-cody](https://github.com/CodyV59/es-theme-EPICMAX-CODY-RGB10MAX)
     - nice system view
     - video/boxart is huge but partially obscured by background
     - weird breakdown of system title (nds vs snes vs nes vs vb)
