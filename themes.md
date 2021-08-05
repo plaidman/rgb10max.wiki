@@ -51,7 +51,7 @@ OK:
 - [supersweet](https://github.com/EmuELEC/es-theme-supersweet-EmuELEC)
     - nice system select
     - game select screen is tiny and hard to read- D new
-- [nes mini](https://github.com/ruckage/es-theme-nes-mini)
+- [snes mini](https://github.com/ruckage/es-theme-snes-mini)
     - fun theme
     - text is unevenly scaled, video kinda small, game list needs fixing
 - retrooz
