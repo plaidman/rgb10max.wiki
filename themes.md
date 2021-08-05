@@ -53,7 +53,7 @@ OK:
     - game select screen is tiny and hard to read- D new
 - [snes mini](https://github.com/ruckage/es-theme-snes-mini)
     - fun theme
-    - text is unevenly scaled, video kinda small, game list needs fixing
+    - uneven blocky scaling
 - retrooz
     - nice videos, W A V E
     - maybe a bit too colorful, distracting, samey
