@@ -1,7 +1,7 @@
 great:
 - [chicuelo](https://github.com/chicueloarcade/es-theme-Chicuelo)
     - interesting layouts and images
-    - _images flash, may need to scale them down to 480p_
+    - _themes use svg - hard to add new ones_
 - [carbon](https://github.com/EmuELEC/es-theme-EmuELEC-carbon)
     - interesting layout - console backgrounds
     - lots of settings to tweak
