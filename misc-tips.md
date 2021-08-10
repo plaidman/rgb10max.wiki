@@ -1,0 +1,1 @@
+- disable `optimize images vram use` in advanced settings for crisper theme images
