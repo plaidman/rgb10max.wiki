@@ -1,6 +1,7 @@
 ## My themes don't look super awesome. Is there something I can do to improve them?
 Try disabling `optimize images vram use` in the ES settings (start) -> advanced settings.
 
+
 ## My device won't charge at all or won't charge when turned off.
 1) Verify that you're using a 5v power adapter. 
 2) When you turn off your device, unplug and re-plug your power adapter.
