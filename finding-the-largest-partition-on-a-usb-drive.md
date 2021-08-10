@@ -1,3 +1,4 @@
+```
 local parts=( `lsblk /dev/sda -nbo SIZE` )
 local len=${#parts[@]}
 local lsize=0
@@ -11,3 +12,4 @@ for (( i=1; i<$len; i++ )); do
 done
 
 mount "/dev/sda$lindex" /mnt/usbdrive
+```
